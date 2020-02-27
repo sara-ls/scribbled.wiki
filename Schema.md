@@ -11,6 +11,10 @@
 |    created_at   |  datetime |          not null         |
 |    updated_at   |  datetime |          not null         |
 
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
 
 **`documents`**
 
@@ -22,10 +26,13 @@
 | description |   string  |        not null       |
 |    author   |   string  |   not null, indexed   |
 |    length   |  interger |        not null       |
-|  publisher  |   string  |   not null, indexed   |
+|  publisher  |   string  |        not null       |
 |    rating   |   float   |                       |
 |  created_at |  datetime |        not null       |
 |  updated_at |  datetime |        not null       |
+
+* index on `title, unique: true`
+* index on `author, unique: true`
 
 
 **`reading list`**
@@ -35,3 +42,6 @@
 |      id     |  integer  | not null, primary key |
 |   user_id   |  integer  | not null, foreign key |
 | document_id |  integer  | not null, foreign key |
+
+* user_id references `users`
+* document_id references `documents`
