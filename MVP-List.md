@@ -5,4 +5,4 @@
 5. Shelves
 6. Likes
 7. Reviews
-8. Reading progress
+8. _Reading progress_
