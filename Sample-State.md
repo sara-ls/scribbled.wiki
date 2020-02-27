@@ -34,7 +34,7 @@
       25: {
         id: 25,
         username: "blue_toucan",
-        authoredChirpIds: []
+        uploadedDocIds: []
       }
     },
   ui: {
