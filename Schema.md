@@ -1,4 +1,4 @@
-users
+`users`
 
 |   Column Name   | Data Type |          Details          |
 |:---------------:|:---------:|:-------------------------:|
@@ -12,7 +12,7 @@ users
 |    updated_at   |  datetime |          not null         |
 
 
-documents
+`documents`
 
 | Column Name | Data Type |        Details        |
 |:-----------:|:---------:|:---------------------:|
@@ -28,7 +28,7 @@ documents
 |  updated_at |  datetime |        not null       |
 
 
-reading list
+`reading list`
 
 | Column Name | Data Type |        Details        |
 |:-----------:|:---------:|:---------------------:|
