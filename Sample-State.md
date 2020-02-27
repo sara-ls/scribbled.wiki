@@ -1,0 +1,48 @@
+```
+{
+  entities: {
+    documents: {
+      1: {
+        id: 1,
+        format: "epub",
+        title: "Grunt",
+        description: "Bestselling author Mary Roach explores the science of keeping human beings intact, awake, 
+                      sane, and uninfected in the bizarre and extreme circumstances of war.",
+        author: "Mary Roach",
+        length: 296,
+        rating: 4.5
+     },
+      2: {
+        id: 1,
+        format: "pdf",
+        title: "Consider the Lobster",
+        description: "Whether covering the three-ring circus of a vicious presidential race, plunging into the
+                      wars between dictionary writers, or confronting the World's Largest Lobster Cooker at the 
+                      annual Maine Lobster Festival, Wallace projects a quality of thought that is uniquely his 
+                      and a voice as powerful and distinct as any in American letters.",
+        author: "David Foster Wallace",
+        length: 353,
+        rating: 4.9
+     }
+    },
+    users: {
+      11: {
+        id: 11,
+        username: "blue_macaw",
+        uploadedDocIds: [1],        
+      },
+      25: {
+        id: 25,
+        username: "blue_toucan",
+        authoredChirpIds: []
+      }
+    },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"]
+  },
+  session: { currentUserId: 25 }
+}
+```
