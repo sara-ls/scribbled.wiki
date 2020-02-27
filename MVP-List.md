@@ -1,9 +1,32 @@
-1. Deploy to Heroku
-2. User authentication
-3. Production README
-4. Saved books CRUD 
-5. Search
-6. Shelves
-7. Likes
-8. _Reviews_
-9. _Reading progress_
+
+
+## 1. Deploy to Heroku
+* Complete on Day 1
+
+## 2. User authentication
+* Estimate: 2-3 days
+* New account creation, login, and guest/demo login
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (creating chirps & likes)
+
+## 3. Saved documents CRUD 
+* Estimate: 3-4 days
+* Logged in users can upload documents
+* Users can view their saved documents
+* Logged in users can delete documents from their saved lists
+
+## 4. Search
+* Estimate: 1-2 days
+* Users can search for documents (by title, author, etc.) 
+
+## 5. Likes/reviews
+* Estimate: 1-2 days
+* Logged in users can like/review documents
+* The like count is displayed for each document
+
+## 6. Shelves
+* Estimate: 1-2 days
+
+## 7. Production README
+* Estimate: 2 hours
