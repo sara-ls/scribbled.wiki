@@ -6,4 +6,4 @@ Welcome to the Scribd-Clone wiki!
 * [Database Schema](https://github.com/sara-ls/Scribd-Clone/wiki/Schema)
 * [Sample State](https://github.com/sara-ls/Scribd-Clone/wiki/Sample-State)
 * [Backend Routes](https://github.com/sara-ls/Scribd-Clone/wiki/Backend-Routes)
-* [Frontend Routes]()
+* [Frontend Routes](https://github.com/sara-ls/Scribd-Clone/wiki/Frontend-Routes)
