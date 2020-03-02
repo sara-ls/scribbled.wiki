@@ -27,7 +27,7 @@ Scribd is a site used to host and share documents. Members have unlimited access
 
 ## 6. Shelves
 * Estimate: 1-2 days
-* Users can organize their documents by shelf
+* Users can organize their documents into various shelves
 
 ## 7. Production README
 * Estimate: 2 hours
