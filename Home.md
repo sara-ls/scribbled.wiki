@@ -1,4 +1,4 @@
-Welcome to the Scribd-Clone wiki!
+Welcome to the Scribbled wiki!
 
 [Live demo]()
 
