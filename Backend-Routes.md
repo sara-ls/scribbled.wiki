@@ -13,8 +13,8 @@
 * `DELETE /api/session` - log out
 
 ### `documents`
-* `GET /api/chirps` - returns relevant documents (filtered by data/params)
-* `GET /api/chirps/:id` - returns a document
-* `POST /api/chirps` - create/upload a document
-* `PATCH /api/chirps/:id` - update a document
-* `DELETE /api/chirps/:id` - delete a document
+* `GET /api/docs` - returns relevant documents (filtered by data/params)
+* `GET /api/docs/:id` - returns a document
+* `POST /api/docs` - create/upload a document
+* `PATCH /api/docs/:id` - update a document
+* `DELETE /api/docs/:id` - delete a document
