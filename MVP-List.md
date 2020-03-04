@@ -13,7 +13,8 @@ Scribbled, a clone of Scribd.com, is a site used to host and share documents. Me
 ## 3. Saved documents CRUD 
 * Estimate: 3-4 days
 * Logged in users can upload documents
-* Users can view their saved documents
+* Logged in users can view their saved documents
+* Logged in users can update their uploaded documents' information
 * Logged in users can delete documents from their saved lists
 
 ## 4. Search
