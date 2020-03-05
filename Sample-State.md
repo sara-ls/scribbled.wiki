@@ -28,17 +28,20 @@
     users: {
       11: {
         id: 11,
-        username: "reading_rainbow",
-        uploadedDocIds: [1],        
+        email: "demo@demo.demo",
+        full_name: "Demo User",
+        uploadedDocIds: [1]        
       },
       25: {
         id: 25,
-        username: "username123",
+        email: "demo@demo.demo",
+        full_name: "Demo User",
         uploadedDocIds: []
       }
     },
   ui: {
-    loading: true/false
+    loading: false,
+    modal: null
   },
   errors: {
     login: ["Incorrect username/password combination"]
