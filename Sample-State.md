@@ -34,8 +34,8 @@
       },
       25: {
         id: 25,
-        email: "demo@demo.demo",
-        full_name: "Demo User",
+        email: "sara@demo.com",
+        full_name: "Sara Sampson",
         uploadedDocIds: []
       }
     },
