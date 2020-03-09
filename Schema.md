@@ -25,7 +25,6 @@
 |    author   |   string  |   not null, indexed   |
 |    length   |  interger |        not null       |
 |  publisher  |   string  |        not null       |
-|    rating   |   float   |                       |
 |  created_at |  datetime |        not null       |
 |  updated_at |  datetime |        not null       |
 
