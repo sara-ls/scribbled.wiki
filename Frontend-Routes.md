@@ -2,17 +2,17 @@ Components are organized as follows:
 * `Root`
   * `App`
     * `NavBar`
+    * `Modal`
+      * `SessionForm`
     *  Main Content Component
     * `Footer`
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * `/`
-  * `HomePage`
-* `/login`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
+  * `Home`
+* `/splash`
+  * `Splash`
 * `/docs`
   * `DocumentsIndex`
     * `DocumentsIndexItem`
