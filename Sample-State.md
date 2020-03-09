@@ -45,7 +45,7 @@
     sidebar: null
   },
   errors: {
-    login: ["Incorrect username/password combination"]
+    session: ["No account found with that email/password combination. Please try again or sign up."]
   },
   session: { currentUserId: 25 }
 }
