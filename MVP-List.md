@@ -10,21 +10,21 @@ Scribbled, a clone of Scribd.com, is a site used to host and share documents. Me
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (viewing, saving, liking/reviewing documents)
 
-## 3. Saved documents CRUD 
+## 3. Documents CRUD 
 * Estimate: 3-4 days
 * Logged in users can upload documents
 * Logged in users can view documents
 * Logged in users can update their uploaded documents' information
 * Logged in users can delete documents from their saved lists
 
-## 4. Search
+## 4. Reviews
+* Estimate: 1-2 days
+* Logged in users can review books
+* The average rating and reviews is displayed for each book
+
+## 5. Search
 * Estimate: 1-2 days
 * Users can search for documents (by title, author, etc.) 
-
-## 5. Likes/reviews
-* Estimate: 1-2 days
-* Logged in users can like/review documents
-* The like count is displayed for each document
 
 ## 6. Shelves
 * Estimate: 1-2 days
