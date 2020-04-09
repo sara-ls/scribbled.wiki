@@ -22,3 +22,9 @@ The following routes, defined in App, will render components between NavBar and 
   * `DocumentShow`
 * `/docs/:docId/edit`
   * `DocumentForm`
+* `/books`
+  * `BooksIndex`
+    * `BooksIndexItem`
+* `/books/:bookId`
+  * `BooksShow`
+    * `BookReviews`
