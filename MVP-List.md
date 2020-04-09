@@ -1,4 +1,4 @@
-Scribbled, a clone of Scribd.com, is a site used to host and share documents and books. Members have unlimited access to Scribd's massive library of e-books, audiobooks, sheet music, and other documents.
+Scribbled, a clone of Scribd.com, is a site used to host and share documents and books. Members have unlimited access to Scribd's library of books and documents.
 
 ## 1. Deploy to Heroku
 * Complete on Day 1
